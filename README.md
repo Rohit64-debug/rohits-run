@@ -1,6 +1,6 @@
 # Rohit's Run - Escape the Labyrinth
 
-[**Play Rohit's Run on Netlify**](https://classy-druid-4d314a.netlify.app/)
+[**Play Rohit's Run**](https://classy-druid-4d314a.netlify.app/)
 
 Guide a mint-green ghost through a maze to the golden portal in the bottom-right corner. Each new maze has a single path from start to finish. Try to escape in fewer moves, then beat your time on the next level.
 
