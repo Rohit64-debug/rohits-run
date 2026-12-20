@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  background: radial-gradient(ellipse at top, #192744, #090f20 80%);
+  color: #f2f6ff;
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+}
